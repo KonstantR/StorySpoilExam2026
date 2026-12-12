@@ -20,10 +20,10 @@ jobs:
           dotnet-version: '10.0.x'
 
       - name: Restore dependencies
-        run: dotnet restore StorySpoilExam2026/StorySpoilExam2026.csproj
+        run: dotnet restore StorySpoilExam2026.slnx
 
       - name: Build solution
-        run: dotnet build StorySpoilExam2026/StorySpoilExam2026.csproj --no-restore
+        run: dotnet build StorySpoilExam2026.slnx --no-restore
 
       - name: Run tests
         run: dotnet test StorySpoilExam2026/StorySpoilExam2026.csproj --no-build --verbosity normal
